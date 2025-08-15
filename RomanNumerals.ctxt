@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=RomanNumerals
+comment0.text=\r\n\ a\ program\ that\ prompts\ the\ user\ to\ enter\ a\ number\ within\ the\ range\ of\r\n\ 1\ through\ 10.\r\n\ The\ program\ should\ display\ the\ Roman\ numeral\ version\ of\ that\ number.\r\n\ If\ conditions\ aren't\ met,\ it\ should\ display\ an\ error\ message.\r\n\ \r\n\ @author\ Jack\ Ramos\r\n\ @version\ 2/7/2024\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2
